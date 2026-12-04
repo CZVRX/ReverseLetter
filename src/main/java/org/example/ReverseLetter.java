@@ -1,8 +1,7 @@
 package org.example;
 
 public class ReverseLetter {
-    public static void main(String[] args) {
-        String words = "J@va the be$t!123";
+    public String reverseLetters(String words) {
         char[] chars = words.toCharArray();
         int left = 0;
         int right = chars.length - 1;
@@ -20,6 +19,11 @@ public class ReverseLetter {
                 right--;
             }
         }
-        System.out.println(new String(chars));
+        return new String(chars);
+    }
+
+    public static void main(String[] args) {
+        ReverseLetter result = new ReverseLetter();
+        System.out.println(result.reverseLetters("J@va the be$t!123"));
     }
 }
