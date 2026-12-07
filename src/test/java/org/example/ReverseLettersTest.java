@@ -13,8 +13,14 @@ public class ReverseLettersTest {
     }
 
     @Test
-    public void reverseLellets_inputEmptyLine_shouldStayEmpty() {
+    public void reverseLetters_inputEmptyLine_shouldStayEmpty() {
         String result = reverseLetter.reverseLetters("");
-        Assertions.assertEquals("",result);
+        Assertions.assertEquals("", result);
+    }
+
+    @Test
+    public void reverseLetters_inputOneLetter_noChanges() {
+        String result = reverseLetter.reverseLetters("a");
+        Assertions.assertEquals("a", result);
     }
 }
