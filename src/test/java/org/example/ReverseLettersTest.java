@@ -61,7 +61,7 @@ public class ReverseLettersTest {
 
     @Test
     public void reverseLetters_inputNull_shouldThrowExceptionMessage() {
-        var ex = assertThrows(NullPointerException.class,
+        NullPointerException ex = assertThrows(NullPointerException.class,
                 () -> reverseLetter.reverseLetters(null));
         assertEquals("Значение не должно быть null", ex.getMessage());
     }
