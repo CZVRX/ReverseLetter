@@ -23,4 +23,10 @@ public class ReverseLettersTest {
         String result = reverseLetter.reverseLetters("a");
         Assertions.assertEquals("a", result);
     }
+
+    @Test
+    public void reverseLetters_inputOnlySymbolsAndNumbers_noChanges() {
+        String result = reverseLetter.reverseLetters("123 !@#");
+        Assertions.assertEquals("123 !@#", result);
+    }
 }
