@@ -1,6 +1,7 @@
 package org.example;
 
 import org.junit.jupiter.api.Assertions;
+import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 public class ReverseLettersTest {
@@ -43,8 +44,15 @@ public class ReverseLettersTest {
     }
 
     @Test
+    @DisplayName("Буква движется вместе со своим регистром")
     public void reverseLetters_registerSensitivity_shouldReverseWithRegister() {
         String result = reverseLetter.reverseLetters("JaVa tHe BeST");
         Assertions.assertEquals("TSeB eHt aVaJ", result);
+    }
+
+    @Test
+    public void reverseLetters_inputNull_shouldStayNull() {
+        String result = reverseLetter.reverseLetters(null);
+        Assertions.assertNull(result);
     }
 }
