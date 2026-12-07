@@ -29,4 +29,10 @@ public class ReverseLettersTest {
         String result = reverseLetter.reverseLetters("123 !@#");
         Assertions.assertEquals("123 !@#", result);
     }
+
+    @Test
+    public void reverseLetters_inputOnlyLetters_shouldReverse() {
+        String result = reverseLetter.reverseLetters("abcd");
+        Assertions.assertEquals("dcba", result);
+    }
 }
