@@ -7,8 +7,14 @@ public class ReverseLettersTest {
     private ReverseLetter reverseLetter = new ReverseLetter();
 
     @Test
-    public void ReverseLetter_defaultCase() {
+    public void reverseLetters_inputWithSymbolsAndNumbers_shouldReverse() {
         String result = reverseLetter.reverseLetters("J@va the be$t!123");
         Assertions.assertEquals("t@eb eht av$J!123", result);
+    }
+
+    @Test
+    public void reverseLellets_inputEmptyLine_shouldStayEmpty() {
+        String result = reverseLetter.reverseLetters("");
+        Assertions.assertEquals("",result);
     }
 }
