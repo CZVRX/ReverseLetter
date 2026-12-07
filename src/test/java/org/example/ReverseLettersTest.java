@@ -41,4 +41,10 @@ public class ReverseLettersTest {
         String result = reverseLetter.reverseLetters("!Javat@hebest?");
         Assertions.assertEquals("!tsebe@htavaJ?", result);
     }
+
+    @Test
+    public void reverseLetters_registerSensitivity_shouldReverseWithRegister() {
+        String result = reverseLetter.reverseLetters("JaVa tHe BeST");
+        Assertions.assertEquals("TSeB eHt aVaJ", result);
+    }
 }
