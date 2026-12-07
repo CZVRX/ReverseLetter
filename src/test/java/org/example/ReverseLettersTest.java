@@ -35,4 +35,10 @@ public class ReverseLettersTest {
         String result = reverseLetter.reverseLetters("abcd");
         Assertions.assertEquals("dcba", result);
     }
+
+    @Test
+    public void reverseLetters_inputWithSymbolsInCenterAndToEdges_shouldReverseOnlyLetters() {
+        String result = reverseLetter.reverseLetters("!Javat@hebest?");
+        Assertions.assertEquals("!tsebe@htavaJ?", result);
+    }
 }
