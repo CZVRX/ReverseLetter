@@ -51,8 +51,8 @@ public class ReverseLettersTest {
     }
 
     @Test
-    public void reverseLetters_inputNull_shouldStayNull() {
-        String result = reverseLetter.reverseLetters(null);
-        Assertions.assertNull(result);
+    public void reverseLetters_inputNull_shouldThrowException() {
+        Assertions.assertThrows(NullPointerException.class,
+                () -> reverseLetter.reverseLetters(null));
     }
 }

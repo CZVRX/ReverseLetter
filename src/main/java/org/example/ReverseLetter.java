@@ -2,6 +2,10 @@ package org.example;
 
 public class ReverseLetter {
     public String reverseLetters(String words) {
+        if (words == null) {
+            throw new NullPointerException("Значение не должно быть null");
+        }
+
         char[] chars = words.toCharArray();
         int left = 0;
         int right = chars.length - 1;
